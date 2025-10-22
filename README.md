@@ -2,6 +2,9 @@
 <h2 align="center">VideoTG-R1: Boosting Video Temporal Grounding via
 Curriculum Reinforcement Learning on Reflected Boundary Annotations</h2>
 
+<p align="center">
+  <a href="https://huggingface.co/Lu9876/VideoTG_R1/tree/main" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue"></a>
+</p>
 
 
 <p align="center">
