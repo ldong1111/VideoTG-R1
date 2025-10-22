@@ -26,9 +26,9 @@ Curriculum Reinforcement Learning on Reflected Boundary Annotations</h2>
 
 **VideoTG-R1**  is a multi-agent system for data-efficient video temporal grounding. It contains three modules: 1) Boundary Reflection Agent filters the training data by identifying and discarding partially annotated samples; 2) Difficulty Estimation Agent estimates the difficulty of each sample via zero-shot evaluation; and 3) Curriculum RL strategy dynamically masks the videos of hard-to-ground samples according to the training steps, to ease the training difficulty of hard-to-ground samples. VideoTG-R1 achieves state-of-the-art performance on Charades-STA and ActivityNet-Captions. Moreover, with only 10\% of the training dataset, our method outperforms models trained on the full dataset under both GRPO and SFT paradigms. 
 
-![xx](./figs/exp1.png) 
+![xx](./figs/BRA.png) 
 
-
+![xx](./figs/curriculum_RL.png) 
 
 ## Code Environment Preparation
 
@@ -72,7 +72,7 @@ cd ./videotg_r1
 bash grpo_train.sh
 ```
 
-## Slow Training
+## Full Training
 1. **boundary reflection agent**
     1. evaluate each dataset from 'qvhighlights,didemo,tacos,queryd,hirest_grounding,hirest_step,cosmo_cap,internvid_vtime'
     2. you can run the code with single/multiple gpus.
