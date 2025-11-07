@@ -3,6 +3,7 @@
 Curriculum Reinforcement Learning on Reflected Boundary Annotations</h2>
 
 <p align="center">
+<a href="https://arxiv.org/pdf/2510.23397" target="_blank"><img src="https://img.shields.io/badge/arXiv-2510.23397-red"></a>
   <a href="https://huggingface.co/Lu9876/VideoTG_R1/tree/main" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue"></a>
 </p>
 
@@ -27,7 +28,7 @@ Curriculum Reinforcement Learning on Reflected Boundary Annotations</h2>
 
 > **TL;DR:** Data-Efficient Video Temporal Grounding.
 
-**VideoTG-R1**  is a multi-agent system for data-efficient video temporal grounding. It contains three modules: 1) Boundary Reflection Agent filters the training data by identifying and discarding partially annotated samples; 2) Difficulty Estimation Agent estimates the difficulty of each sample via zero-shot evaluation; and 3) Curriculum RL strategy dynamically masks the videos of hard-to-ground samples according to the training steps, to ease the training difficulty of hard-to-ground samples. VideoTG-R1 achieves state-of-the-art performance on Charades-STA and ActivityNet-Captions. Moreover, with only 10\% of the training dataset, our method outperforms models trained on the full dataset under both GRPO and SFT paradigms. 
+**VideoTG-R1**  is a multi-agent system for data-efficient video temporal grounding. It contains three modules: 1) Boundary Reflection Agent filters the training data by identifying and discarding partially annotated samples; 2) Difficulty Estimation Agent estimates the difficulty of each sample via zero-shot evaluation; and 3) Curriculum RL strategy dynamically masks the videos of hard-to-ground samples according to the training steps, to ease the training difficulty of hard-to-ground samples. VideoTG-R1 achieves state-of-the-art performance on Charades-STA and ActivityNet-Captions. Moreover, with only 10\% of the training samples and 21\% of the computational budget, VideoTG-R1 outperforms full-data counterparts under both group relative policy optimization (GRPO) and supervised fine-tuning (SFT).
 
 ![xx](./figs/BRA.png) 
 
