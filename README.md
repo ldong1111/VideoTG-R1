@@ -1,28 +1,4 @@
 
-<h2 align="center">VideoTG-R1: Boosting Video Temporal Grounding via
-Curriculum Reinforcement Learning on Reflected Boundary Annotations</h2>
-
-<p align="center">
-<a href="https://arxiv.org/pdf/2510.23397" target="_blank"><img src="https://img.shields.io/badge/arXiv-2510.23397-red"></a>
-  <a href="https://huggingface.co/Lu9876/VideoTG_R1/tree/main" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue"></a>
-</p>
-
-
-<p align="center">
-  Lu Dong<sup>1,3</sup>, Haiyu Zhang<sup>2,3</sup>, Han Lin<sup>4,3</sup>, Ziang Yan<sup>5,3</sup>, Xiangyu Zeng<sup>6,3</sup>, Hongjie Zhang<sup>3</sup>, Yifei Huang<sup>3</sup>, Yi Wang<sup>3</sup>, Zhen-Hua Ling<sup>1</sup>, Limin Wang<sup>6,3</sup>, Yali Wang<sup>7,3</sup><sup>&dagger;</sup>
-  <p align="center">
-    <sup>1</sup>University of Science and Technology of China &nbsp;&nbsp;
-    <sup>2</sup>Beihang University &nbsp;&nbsp;
-    <sup>3</sup>Shanghai Artificial Intelligence Laboratory<br>
-    <sup>4</sup>Shanghai Jiao Tong University &nbsp;&nbsp;
-    <sup>5</sup>Zhejiang University &nbsp;&nbsp;
-    <sup>6</sup>Nanjing University &nbsp;&nbsp;
-    <sup>7</sup>Chinese Academy of Sciences
-  </p>
-</p>
-
-<p align="center">&dagger; Corresponding author</p>
-
 
 ![xxxxxxxx](./figs/main.png) 
 
